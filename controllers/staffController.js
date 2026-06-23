@@ -95,7 +95,6 @@ exports.createProduct = (req, res) => {
         action: "/staff/products",
         product: productFromBody(req.body),
         error: err.message,
-        s,
       }),
     );
   }
